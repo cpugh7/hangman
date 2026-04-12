@@ -1,0 +1,8 @@
+node_modules
+dist
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+server/node_modules
+server/tests
